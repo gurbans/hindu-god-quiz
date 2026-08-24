@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Which Hindu God Are You?</title>
+  <link rel="stylesheet" href="styles.css?v=33">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="stars"></div>
+  <main class="container">
+    <header class="hero" id="hero">
+      <div class="hero-icon">🪷</div>
+      <h1>Which Hindu God Are You?</h1>
+      <p class="subtitle">Answer 12 fun questions and discover your divine match!</p>
+      <button class="btn btn-primary" id="start-btn">Start the Quiz ✨</button>
+    </header>
+
+    <section class="quiz hidden" id="quiz-section">
+      <div class="progress-bar">
+        <div class="progress-fill" id="progress-fill"></div>
+      </div>
+      <p class="question-count" id="question-count">Question 1 of 12</p>
+      <h2 class="question-text" id="question-text"></h2>
+      <div class="options" id="options"></div>
+      <div class="quiz-nav">
+        <button class="btn btn-nav" id="back-btn" disabled>← Back</button>
+        <button class="btn btn-nav btn-primary" id="next-btn" disabled>Next →</button>
+      </div>
+    </section>
+
+    <section class="result hidden" id="result-section">
+      <p class="result-label">You are most like...</p>
+      <h2 class="god-name" id="god-name"></h2>
+      <div class="god-image-wrap">
+        <img class="god-image" id="god-image" src="" alt="">
+      </div>
+      <p class="god-description" id="god-description"></p>
+      <div class="fun-fact">
+        <span class="fun-fact-badge">🌟 Fun Fact</span>
+        <p id="fun-fact"></p>
+      </div>
+      <div class="credits-box" id="credits">
+        <p id="credits-text">Made by Ekas Singh with help from Anay Gedia</p>
+      </div>
+      <div class="result-actions">
+        <button class="btn btn-secondary" id="retry-btn">Take Quiz Again 🔄</button>
+        <button class="btn btn-primary" id="stats-btn">See Everyone's Results 📊</button>
+        <button class="btn btn-accent" id="add-result-btn">Add Your Results ➕</button>
+      </div>
+      <p class="add-result-message hidden" id="add-result-message"></p>
+    </section>
+
+    <div class="password-modal hidden" id="password-modal" role="dialog" aria-modal="true" aria-labelledby="password-modal-title">
+      <div class="password-box">
+        <h3 id="password-modal-title">Enter Password</h3>
+        <p class="password-hint">Enter the password to add your result to the stats page.</p>
+        <input class="password-input" id="password-input" type="password" autocomplete="off" placeholder="Password">
+        <p class="password-error hidden" id="password-error">Wrong password. Try again!</p>
+        <div class="password-actions">
+          <button class="btn btn-nav" id="password-cancel-btn">Cancel</button>
+          <button class="btn btn-primary" id="password-submit-btn">Submit</button>
+        </div>
+      </div>
+    </div>
+
+    <section class="stats hidden" id="stats-section">
+      <h2 class="stats-title">Who Got Which God?</h2>
+      <p class="stats-subtitle" id="stats-total">Based on 0 quiz results</p>
+      <div class="stats-list" id="stats-list"></div>
+      <div class="stats-actions">
+        <button class="btn btn-secondary" id="stats-retry-btn">Take Quiz Again 🔄</button>
+        <button class="btn btn-nav" id="stats-home-btn">Back to Home 🏠</button>
+      </div>
+    </section>
+  </main>
+  <script src="quiz.js?v=34"></script>
+</body>
+</html>
