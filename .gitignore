@@ -1,4 +1,5 @@
 .DS_Store
 *.zip
+.bin/
 Play Quiz.command
 Deploy to Internet.command
